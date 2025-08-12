@@ -9,9 +9,18 @@
 </head>
 
 <body> 
+<div>
     <div class="content">
         <img src="img/logo.png" alt="My Logo" class="logo">
+        <div>
+            <img src="img/logo.png" alt="My Logo" class="logo1">
+        </div>
+
     </div>
+    
+
+
+
     <div class="main-container">
         <div class="sidebar">
             <h2>MENU</h2>
@@ -28,12 +37,32 @@
                 </li>
                 <li><a href="#">Contact Us</a></li>
             </ul>
+
+            
         </div>
 
+
+        <div class=" -content"> <!-- ✅ กล่องใหม่ ครอบ ab-box กับ title -->
         <div class="ab-box">
-            EazyCompterSolution
+            <img src="img/top.png"  alt="Logo"    class="toplogo">
+        </div>
+
+        <div class = "title">
+                Eazy Computer Solution
+                <br>
+                Hot Line Call : 08 1262 6643
+                <br>
+                ปรึกษางานออกแบบ/ข้อมูลสินค้า ติดต่อฝ่ายขาย Sales Team
+                <br>
+                Call : 0 4324 7571 ต่อ 1
+                
         </div>
     </div>
+
+    
+        </div>   
+
+</div>
 </body>
 
 </html>

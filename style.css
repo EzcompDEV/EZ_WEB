@@ -17,6 +17,8 @@
     border: 2px solid slategray;
     border-radius: 10px;
     width: 265px;
+    display: flex;        /* วางภาพแนวนอน */
+
 }
 
 .sidebar ul {
@@ -72,29 +74,14 @@
     background-color: rgba(121, 121, 121, 0.479);
 }
 
-.ab-box {
-    border: 2px solid black;
-    align-items: flex-start;
-    text-align: center;
-    margin-top: 20px;
-    display: flex;
-    width: 800px;
-    height: 350px;
-    border-radius: 10px;
-    justify-content: center;
-    /* จัดกลางแนวนอน */
-    margin: 11px auto;
-    gap: 1px;
-    padding: 20px;
-    /* ระยะห่าง sidebar กับ ab-box */
-}
+
 
 .main-container {
     display: flex;
     /* วาง .sidebar กับ .ab-box ข้างกัน */
     align-items: flex-start;
     /* ชิดบน */
-    gap: 20px;
+    gap: 1px;
     /* ระยะห่างระหว่างสองกล่อง */
 }
 
@@ -102,3 +89,44 @@
     flex-shrink: 0;
     /* ไม่ให้ sidebar หด */
 }
+/* ปรับ ab-box และ title ให้ขนาดเท่ากัน */
+.ab-box,
+.title {
+  width: 800px;
+  height: 350px;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+.right-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;         /* ✅ จัดให้ content อยู่กลาง */
+  flex-grow: 1;
+  gap: 10px;
+}
+
+
+.toplogo{
+    width: 800px;        /* ปรับความกว้างตามที่ต้องการ */
+    display: block;      /* ป้องกันช่องว่างด้านล่าง */
+    margin: 10px auto;   /* จัดภาพให้อยู่กึ่งกลางแนวนอน */
+    height: 330px;           /* ✅ รักษาสัดส่วน */
+    display: block;
+}
+.logo1{
+    width: 265px;        /* ปรับความกว้างตามที่ต้องการ */
+    display: block;      /* ป้องกันช่องว่างด้านล่าง */
+    margin: 10px auto;   /* จัดภาพให้อยู่กึ่งกลางแนวนอน */
+    display: block;
+    padding-left: 20px;
+    
+}
+
+
