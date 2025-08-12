@@ -1,0 +1,104 @@
+.sidebar {
+    border: 2px solid slategray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 245px;
+    /* ปรับให้กว้างขึ้น เพื่อรองรับเมนูยาว */
+    min-height: 260px;
+    /* กำหนดความสูงขั้นต่ำ */
+    margin-top: 10px;
+    margin-right: 10px;
+    background-color: #96e1ee54;
+    text-align: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.content {
+    border: 2px solid slategray;
+    border-radius: 10px;
+    width: 265px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    position: relative;
+}
+
+
+/* ลิงก์เมนูหลัก */
+
+.sidebar a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    border-radius: 8px;
+}
+
+
+/* Hover เมนูหลัก */
+
+.sidebar a:hover {
+    background-color: rgba(133, 133, 133, 0.5);
+}
+
+
+/* สไตล์ Dropdown ให้โทนเดียวกับ sidebar */
+
+.dropdown-content {
+    display: none;
+    padding-left: 10px;
+    background-color: #cccccc70;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+
+.dropdown-content li a {
+    padding: 8px 10px;
+    color: black;
+    display: block;
+    border-radius: 6px;
+}
+
+
+/* Hover ของเมนูย่อย */
+
+.dropdown-content li a:hover {
+    background-color: rgba(121, 121, 121, 0.479);
+}
+
+.ab-box {
+    border: 2px solid black;
+    align-items: flex-start;
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    width: 800px;
+    height: 350px;
+    border-radius: 10px;
+    justify-content: center;
+    /* จัดกลางแนวนอน */
+    margin: 11px auto;
+    gap: 1px;
+    padding: 20px;
+    /* ระยะห่าง sidebar กับ ab-box */
+}
+
+.main-container {
+    display: flex;
+    /* วาง .sidebar กับ .ab-box ข้างกัน */
+    align-items: flex-start;
+    /* ชิดบน */
+    gap: 20px;
+    /* ระยะห่างระหว่างสองกล่อง */
+}
+
+.sidebar {
+    flex-shrink: 0;
+    /* ไม่ให้ sidebar หด */
+}
